@@ -1,7 +1,7 @@
 # 🏥 Healthcare Claims Anomaly Detection Dashboard
 https://neha-claims-anomaly.streamlit.app/
 
-An interactive **Streamlit web app** that detects billing anomalies in healthcare claims data using statistical methods — built to mirror real payer analytics workflows.
+An interactive **Streamlit web app** that detects billing anomalies in healthcare claims data using statistical methods - built to mirror real payer analytics workflows.
 
 ## 🔍 What This Project Does
 
